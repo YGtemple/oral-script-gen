@@ -1,0 +1,8 @@
+node_modules/
+out/
+video/build/
+video/out/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
